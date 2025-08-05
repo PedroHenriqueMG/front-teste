@@ -14,7 +14,7 @@ A powerful Next.js application for creating and managing dynamic forms with cond
 1. **Clone and install dependencies:**
    ```bash
    git clone <repository-url>
-   cd dynamic-form-builder
+   cd front-teste
    npm install
    ```
 
